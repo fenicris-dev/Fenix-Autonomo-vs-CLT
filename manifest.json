@@ -1,0 +1,12 @@
+{
+  "name": "Fênix | Autônomos com INSS e Previsões",
+  "short_name": "Autônomos INSS",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#041273",
+  "theme_color": "#041273",
+  "icons": [
+    {"src": "https://fenicris-dev.github.io/Fenix-Core/Icon/Fenix_Icone_192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "https://fenicris-dev.github.io/Fenix-Core/Icon/Fenix_Icone_512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}
